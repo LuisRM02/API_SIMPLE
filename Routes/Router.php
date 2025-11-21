@@ -1,4 +1,6 @@
 <?php
+require PROJECT_ROOT_PATH . "/core/ErrorController.php";
+
 class Router{
     private $uri;
     private $method;
@@ -20,7 +22,7 @@ class Router{
     public function addRoute($method, $url, $controller, $action){
         $this->routes[] = [
             'method' => strtoupper($method),
-            'url' => $url,
+            'url' => PROJ_NAME . $url,
             'controller' => $controller,
             'action' => $action
         ];

@@ -55,4 +55,14 @@ class Database
             throw New Exception( $e->getMessage() );
         }	
     }
+
+    public function testConnection() {
+        try {
+            // Ejecuta un SELECT simple que siempre debe funcionar
+            return $this->connection->query("SELECT 1");
+        } catch (PDOException $e) {
+            throw new Exception("Database connection test failed: " . $e->getMessage());
+        }
+    }
+    
 }

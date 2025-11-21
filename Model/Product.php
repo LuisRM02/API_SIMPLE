@@ -1,5 +1,5 @@
 <?php
-    require_once PROJECT_ROOT_PATH . "/Model/Database.php";
+    require_once PROJECT_ROOT_PATH . "/core/Database.php";
 
     class Product extends Database{
 
